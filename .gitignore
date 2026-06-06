@@ -1,0 +1,66 @@
+# Виртуальное окружение (самое важное!)
+venv/
+env/
+.env
+.venv
+
+# Файлы байт-кода Python
+__pycache__/
+*.py[cod]
+*.pyc
+
+# Файлы тестов и покрытия
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+
+# Файлы редакторов (уберите лишнее)
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Файлы логов и временные файлы
+*.log
+*.tmp
+*.bak
+
+# Файлы с секретами (НИКОГДА не загружайте!)
+*.env
+config.local.py
+secrets.py
+.key
+.pem
+
+# Файлы дистрибутивов
+dist/
+build/
+*.egg-info/
+*.egg
+
+# Файлы менеджеров пакетов
+pip-log.txt
+pip-delete-this-directory.txt
+
+
+
+# Виртуальное окружение
+venv/
+env/
+.venv/
+
+# Кэш Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Данные пользователя (важно!)
+user_data/*.xlsx
+user_data/*.xls
+*.db
+
+# Файлы IDE
+.vscode/
+.idea/

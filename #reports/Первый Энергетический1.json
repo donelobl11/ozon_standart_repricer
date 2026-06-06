@@ -1,0 +1,522 @@
+[
+    {
+        "id": 3534475174,
+        "name": "Инвертор МАП DOMINATOR 48В 15 кВт",
+        "offer_id": "1425",
+        "is_archived": false,
+        "is_autoarchived": false,
+        "barcodes": [],
+        "description_category_id": 17028631,
+        "type_id": 91894,
+        "created_at": "2026-01-29T19:24:21.980044Z",
+        "images": [],
+        "currency_code": "RUB",
+        "min_price": "",
+        "old_price": "",
+        "price": "549770.00",
+        "sources": [
+            {
+                "sku": 3470145311,
+                "source": "sds",
+                "created_at": "2026-01-29T19:24:54.119041Z",
+                "shipment_type": "SHIPMENT_TYPE_GENERAL",
+                "quant_code": ""
+            }
+        ],
+        "model_info": {
+            "model_id": 113915734,
+            "count": 1
+        },
+        "commissions": [
+            {
+                "delivery_amount": 25,
+                "percent": 32,
+                "return_amount": 768.61,
+                "sale_schema": "FBO",
+                "value": 175926.4
+            },
+            {
+                "delivery_amount": 25,
+                "percent": 41,
+                "return_amount": 1193.88,
+                "sale_schema": "FBS",
+                "value": 225405.7
+            },
+            {
+                "percent": 37,
+                "sale_schema": "RFBS",
+                "value": 203414.9
+            },
+            {
+                "percent": 37,
+                "sale_schema": "FBP",
+                "value": 203414.9
+            }
+        ],
+        "is_prepayment_allowed": true,
+        "volume_weight": 55,
+        "has_discounted_fbo_item": false,
+        "is_discounted": false,
+        "discounted_fbo_stocks": 0,
+        "stocks": {
+            "has_stock": true,
+            "stocks": [
+                {
+                    "present": 4000,
+                    "reserved": 0,
+                    "sku": 3470145311,
+                    "source": "fbs"
+                }
+            ]
+        },
+        "errors": [],
+        "updated_at": "2026-01-29T19:25:00.004546Z",
+        "vat": "0.22",
+        "visibility_details": {
+            "has_price": true,
+            "has_stock": true
+        },
+        "price_indexes": {
+            "color_index": "COLOR_INDEX_RED",
+            "external_index_data": {
+                "minimal_price": "",
+                "minimal_price_currency": "RUB",
+                "price_index_value": 0
+            },
+            "ozon_index_data": {
+                "minimal_price": "226007.00",
+                "minimal_price_currency": "RUB",
+                "price_index_value": 1.4
+            },
+            "self_marketplaces_index_data": {
+                "minimal_price": "",
+                "minimal_price_currency": "RUB",
+                "price_index_value": 0
+            }
+        },
+        "images360": [],
+        "is_kgt": true,
+        "color_image": [],
+        "primary_image": [
+            "https://cdn1.ozone.ru/s3/multimedia-f/6127572207.jpg"
+        ],
+        "statuses": {
+            "status": "price_sent",
+            "status_failed": "",
+            "moderate_status": "approved",
+            "validation_status": "success",
+            "status_name": "Продается",
+            "status_description": "",
+            "is_created": true,
+            "status_tooltip": "",
+            "status_updated_at": "2026-01-29T19:24:54.544519Z"
+        },
+        "is_super": false,
+        "is_seasonal": false,
+        "promotions": [
+            {
+                "is_enabled": false,
+                "type": "REVIEWS_PROMO"
+            }
+        ],
+        "sku": 3470145311,
+        "availabilities": [
+            {
+                "availability": "AVAILABLE",
+                "reasons": [],
+                "sku": 3470145311,
+                "source": "sds"
+            }
+        ]
+    },
+    {
+        "id": 3534475170,
+        "name": "Инвертор МАП DOMINATOR UPS 24В 4.5 кВт",
+        "offer_id": "1476",
+        "is_archived": false,
+        "is_autoarchived": false,
+        "barcodes": [],
+        "description_category_id": 17028631,
+        "type_id": 91894,
+        "created_at": "2026-01-29T19:24:21.978575Z",
+        "images": [],
+        "currency_code": "RUB",
+        "min_price": "",
+        "old_price": "",
+        "price": "273218.00",
+        "sources": [
+            {
+                "sku": 3470145595,
+                "source": "sds",
+                "created_at": "2026-01-29T19:25:03.890650Z",
+                "shipment_type": "SHIPMENT_TYPE_GENERAL",
+                "quant_code": ""
+            }
+        ],
+        "model_info": {
+            "model_id": 180573127,
+            "count": 1
+        },
+        "commissions": [
+            {
+                "delivery_amount": 25,
+                "percent": 32,
+                "return_amount": 585.61,
+                "sale_schema": "FBO",
+                "value": 87429.76
+            },
+            {
+                "delivery_amount": 25,
+                "percent": 41,
+                "return_amount": 913.2,
+                "sale_schema": "FBS",
+                "value": 112019.38
+            },
+            {
+                "percent": 37,
+                "sale_schema": "RFBS",
+                "value": 101090.66
+            },
+            {
+                "percent": 37,
+                "sale_schema": "FBP",
+                "value": 101090.66
+            }
+        ],
+        "is_prepayment_allowed": true,
+        "volume_weight": 24.9,
+        "has_discounted_fbo_item": false,
+        "is_discounted": false,
+        "discounted_fbo_stocks": 0,
+        "stocks": {
+            "has_stock": true,
+            "stocks": [
+                {
+                    "present": 1000,
+                    "reserved": 0,
+                    "sku": 3470145595,
+                    "source": "fbs"
+                }
+            ]
+        },
+        "errors": [],
+        "updated_at": "2026-01-29T19:25:08.082225Z",
+        "vat": "0.22",
+        "visibility_details": {
+            "has_price": true,
+            "has_stock": true
+        },
+        "price_indexes": {
+            "color_index": "COLOR_INDEX_RED",
+            "external_index_data": {
+                "minimal_price": "",
+                "minimal_price_currency": "RUB",
+                "price_index_value": 0
+            },
+            "ozon_index_data": {
+                "minimal_price": "140703.00",
+                "minimal_price_currency": "RUB",
+                "price_index_value": 1.28
+            },
+            "self_marketplaces_index_data": {
+                "minimal_price": "",
+                "minimal_price_currency": "RUB",
+                "price_index_value": 0
+            }
+        },
+        "images360": [],
+        "is_kgt": false,
+        "color_image": [],
+        "primary_image": [
+            "https://cdn1.ozone.ru/s3/multimedia-u/6338976102.jpg"
+        ],
+        "statuses": {
+            "status": "price_sent",
+            "status_failed": "",
+            "moderate_status": "approved",
+            "validation_status": "success",
+            "status_name": "Продается",
+            "status_description": "",
+            "is_created": true,
+            "status_tooltip": "",
+            "status_updated_at": "2026-01-29T19:25:06.360689Z"
+        },
+        "is_super": false,
+        "is_seasonal": false,
+        "promotions": [
+            {
+                "is_enabled": true,
+                "type": "REVIEWS_PROMO"
+            }
+        ],
+        "sku": 3470145595,
+        "availabilities": [
+            {
+                "availability": "AVAILABLE",
+                "reasons": [],
+                "sku": 3470145595,
+                "source": "sds"
+            }
+        ]
+    },
+    {
+        "id": 3534475233,
+        "name": "Инвертор МАП DOMINATOR UPS 48В 20 кВт",
+        "offer_id": "1486",
+        "is_archived": false,
+        "is_autoarchived": false,
+        "barcodes": [],
+        "description_category_id": 17028631,
+        "type_id": 91894,
+        "created_at": "2026-01-29T19:24:22.037076Z",
+        "images": [],
+        "currency_code": "RUB",
+        "min_price": "",
+        "old_price": "",
+        "price": "657923.00",
+        "sources": [
+            {
+                "sku": 3470145552,
+                "source": "sds",
+                "created_at": "2026-01-29T19:25:03.173633Z",
+                "shipment_type": "SHIPMENT_TYPE_GENERAL",
+                "quant_code": ""
+            }
+        ],
+        "model_info": {
+            "model_id": 180573104,
+            "count": 1
+        },
+        "commissions": [
+            {
+                "delivery_amount": 25,
+                "percent": 32,
+                "return_amount": 997.36,
+                "sale_schema": "FBO",
+                "value": 210535.36
+            },
+            {
+                "delivery_amount": 25,
+                "percent": 41,
+                "return_amount": 1544.73,
+                "sale_schema": "FBS",
+                "value": 269748.43
+            },
+            {
+                "percent": 37,
+                "sale_schema": "RFBS",
+                "value": 243431.51
+            },
+            {
+                "percent": 37,
+                "sale_schema": "FBP",
+                "value": 243431.51
+            }
+        ],
+        "is_prepayment_allowed": true,
+        "volume_weight": 61,
+        "has_discounted_fbo_item": false,
+        "is_discounted": false,
+        "discounted_fbo_stocks": 0,
+        "stocks": {
+            "has_stock": true,
+            "stocks": [
+                {
+                    "present": 1000,
+                    "reserved": 0,
+                    "sku": 3470145552,
+                    "source": "fbs"
+                }
+            ]
+        },
+        "errors": [],
+        "updated_at": "2026-01-29T19:25:08.378159Z",
+        "vat": "0.22",
+        "visibility_details": {
+            "has_price": true,
+            "has_stock": true
+        },
+        "price_indexes": {
+            "color_index": "COLOR_INDEX_RED",
+            "external_index_data": {
+                "minimal_price": "",
+                "minimal_price_currency": "RUB",
+                "price_index_value": 0
+            },
+            "ozon_index_data": {
+                "minimal_price": "344541.00",
+                "minimal_price_currency": "RUB",
+                "price_index_value": 1.26
+            },
+            "self_marketplaces_index_data": {
+                "minimal_price": "",
+                "minimal_price_currency": "RUB",
+                "price_index_value": 0
+            }
+        },
+        "images360": [],
+        "is_kgt": true,
+        "color_image": [],
+        "primary_image": [
+            "https://cdn1.ozone.ru/s3/multimedia-u/6338976102.jpg"
+        ],
+        "statuses": {
+            "status": "price_sent",
+            "status_failed": "",
+            "moderate_status": "approved",
+            "validation_status": "success",
+            "status_name": "Продается",
+            "status_description": "",
+            "is_created": true,
+            "status_tooltip": "",
+            "status_updated_at": "2026-01-29T19:25:05.429997Z"
+        },
+        "is_super": false,
+        "is_seasonal": false,
+        "promotions": [
+            {
+                "is_enabled": false,
+                "type": "REVIEWS_PROMO"
+            }
+        ],
+        "sku": 3470145552,
+        "availabilities": [
+            {
+                "availability": "AVAILABLE",
+                "reasons": [],
+                "sku": 3470145552,
+                "source": "sds"
+            }
+        ]
+    },
+    {
+        "id": 3534475234,
+        "name": "Инвертор МАП HYBRID 48В 15 кВт x3",
+        "offer_id": "1468",
+        "is_archived": false,
+        "is_autoarchived": false,
+        "barcodes": [],
+        "description_category_id": 17028631,
+        "type_id": 91894,
+        "created_at": "2026-01-29T19:24:22.040243Z",
+        "images": [],
+        "currency_code": "RUB",
+        "min_price": "",
+        "old_price": "",
+        "price": "1428874.00",
+        "sources": [
+            {
+                "sku": 3470145304,
+                "source": "sds",
+                "created_at": "2026-01-29T19:24:53.927859Z",
+                "shipment_type": "SHIPMENT_TYPE_GENERAL",
+                "quant_code": ""
+            }
+        ],
+        "model_info": {
+            "model_id": 113899063,
+            "count": 1
+        },
+        "commissions": [
+            {
+                "delivery_amount": 25,
+                "percent": 32,
+                "return_amount": 2552.86,
+                "sale_schema": "FBO",
+                "value": 457239.68
+            },
+            {
+                "delivery_amount": 25,
+                "percent": 41,
+                "return_amount": 3930.51,
+                "sale_schema": "FBS",
+                "value": 585838.34
+            },
+            {
+                "percent": 37,
+                "sale_schema": "RFBS",
+                "value": 528683.38
+            },
+            {
+                "percent": 37,
+                "sale_schema": "FBP",
+                "value": 528683.38
+            }
+        ],
+        "is_prepayment_allowed": true,
+        "volume_weight": 100.5,
+        "has_discounted_fbo_item": false,
+        "is_discounted": false,
+        "discounted_fbo_stocks": 0,
+        "stocks": {
+            "has_stock": true,
+            "stocks": [
+                {
+                    "present": 1000,
+                    "reserved": 0,
+                    "sku": 3470145304,
+                    "source": "fbs"
+                }
+            ]
+        },
+        "errors": [],
+        "updated_at": "2026-01-29T19:24:58.052326Z",
+        "vat": "0.22",
+        "visibility_details": {
+            "has_price": true,
+            "has_stock": true
+        },
+        "price_indexes": {
+            "color_index": "COLOR_INDEX_RED",
+            "external_index_data": {
+                "minimal_price": "",
+                "minimal_price_currency": "RUB",
+                "price_index_value": 0
+            },
+            "ozon_index_data": {
+                "minimal_price": "732611.00",
+                "minimal_price_currency": "RUB",
+                "price_index_value": 1.28
+            },
+            "self_marketplaces_index_data": {
+                "minimal_price": "",
+                "minimal_price_currency": "RUB",
+                "price_index_value": 0
+            }
+        },
+        "images360": [],
+        "is_kgt": true,
+        "color_image": [],
+        "primary_image": [
+            "https://cdn1.ozone.ru/s3/multimedia-2/6127572266.jpg"
+        ],
+        "statuses": {
+            "status": "price_sent",
+            "status_failed": "",
+            "moderate_status": "approved",
+            "validation_status": "success",
+            "status_name": "Продается",
+            "status_description": "",
+            "is_created": true,
+            "status_tooltip": "",
+            "status_updated_at": "2026-01-29T19:24:56.145472Z"
+        },
+        "is_super": false,
+        "is_seasonal": false,
+        "promotions": [
+            {
+                "is_enabled": false,
+                "type": "REVIEWS_PROMO"
+            }
+        ],
+        "sku": 3470145304,
+        "availabilities": [
+            {
+                "availability": "AVAILABLE",
+                "reasons": [],
+                "sku": 3470145304,
+                "source": "sds"
+            }
+        ]
+    }
+]
